@@ -83,7 +83,7 @@ function IconButton({ icon: Icon, label, dot = false }) {
       aria-label={label}
       className="relative grid place-items-center h-10 w-10 rounded-full text-brand-navy-950/80 hover:text-brand-navy-950 hover:bg-brand-navy-950/5 transition-colors"
     >
-      <Icon className="h-[19px] w-[19px]" />
+      <Icon className="h-4.75 w-4.75" />
       {dot && (
         <span className="absolute top-2 right-2.5 h-1.5 w-1.5 rounded-full bg-brand-red-500" />
       )}
