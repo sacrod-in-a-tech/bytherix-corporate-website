@@ -8,7 +8,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-paper-50 pt-[92px] pb-10 sm:pb-12 lg:pb-14"
+      className="relative overflow-hidden bg-paper-50 pt-23 pb-10 sm:pb-12 lg:pb-14"
     >
       <HeroBackground />
       <div className="pointer-events-none absolute inset-0 bg-hero-mesh" />

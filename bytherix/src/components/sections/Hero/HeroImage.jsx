@@ -1,29 +1,36 @@
 import { useRef } from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import {
-  Code2,
-  Smartphone,
-  Sparkles,
-  ShieldCheck,
-  Cloud,
-  Radio,
-  Bot,
-  CircuitBoard,
-} from "lucide-react";
+// import {
+//   Code2,
+//   Smartphone,
+//   Sparkles,
+//   ShieldCheck,
+//   Cloud,
+//   Radio,
+//   Bot,
+//   CircuitBoard,
+// } from "lucide-react";
+import webdev from "../../../assets/heroicon/webicon.png";
+import cloud from "../../../assets/heroicon/cloudicon.png";
+import cy from "../../../assets/heroicon/cybericon.png";
+import game from "../../../assets/heroicon/gameicon.png";
+import iot from "../../../assets/heroicon/ioticon.png";
+import pcb from "../../../assets/heroicon/pcbicon.png";
+import mobile from "../../../assets/heroicon/mobileicon.png";
 import { cn } from "../../../utils/cn";
 
 const RADIUS = 38; // percent, distance of each node from center
 const NODE_SIZE = 92; // px, base card width at desktop scale
 
 const NODES = [
-  { label: "Web Development", icon: Code2, angle: -90 },
-  { label: "Mobile Apps", icon: Smartphone, angle: -45 },
-  { label: "AI", icon: Sparkles, angle: 0 },
-  { label: "Cybersecurity", icon: ShieldCheck, angle: 45 },
-  { label: "Cloud", icon: Cloud, angle: 90 },
-  { label: "PCB Design", icon: CircuitBoard, angle: 135 },
-  { label: "IoT", icon: Radio, angle: 180 },
-  { label: "Robotics", icon: Bot, angle: 225 },
+  { label: "Web Development", image: webdev, angle: -135 },
+  { label: "Mobile Apps", image: mobile, angle: -180 },
+  { label: "Game", image: game, angle: 135 },
+  { label: "Cybersecurity", image: cy, angle: -45 },
+  { label: "Cloud", image: cloud, angle: 90 },
+  { label: "PCB Design", image: pcb, angle: 45 },
+  { label: "IoT", image: iot, angle: 0 },
+  // { label: "logo", image: logo, angle: 225 },
 ].map((n, i) => {
   const rad = (n.angle * Math.PI) / 180;
   return {
@@ -83,7 +90,7 @@ export default function HeroImage() {
       initial={{ opacity: 0, scale: 0.94 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.8, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-      className="relative mx-auto w-full max-w-[600px] lg:max-w-[560px]"
+      className="relative mx-auto w-full max-w-150 lg:max-w-140"
       style={{ perspective: 1400 }}
     >
       {/* Restored geometric panel — the original navy angular block,
@@ -124,7 +131,7 @@ export default function HeroImage() {
         <div className="absolute left-[12%] bottom-[8%] h-44 w-44 rounded-full bg-brand-red-500/20 blur-[80px]" />
       </div>
 
-      <div className="lg:-translate-x-[26%]">
+      <div className="lg:translate-x-[26%]">
         <div
           ref={containerRef}
           onMouseMove={handleMouseMove}
@@ -220,9 +227,13 @@ export default function HeroImage() {
                 >
                   <div className={cn(node.float)}>
                     <div className="flex flex-col items-center gap-1.5 rounded-2xl border border-white/25 bg-white/10 px-2.5 py-3 text-center shadow-[0_8px_30px_-8px_rgba(0,0,0,0.5)] backdrop-blur-md">
-                      <span className="grid h-8 w-8 place-items-center rounded-xl bg-white/90 text-brand-navy-900">
-                        <node.icon className="h-4 w-4" strokeWidth={2} />
-                      </span>
+                     <span className="grid h-12 w-12 overflow-hidden rounded-xl bg-white">
+  <img
+    src={node.image}
+    alt={node.label}
+    className="h-full w-full object-cover"
+  />
+</span>
                       <span className="font-body text-[10px] font-semibold leading-tight text-white/90">
                         {node.label}
                       </span>
@@ -261,7 +272,7 @@ export default function HeroImage() {
               <span className="absolute inset-0 rounded-[28px] animate-pulse-ring" />
               <div className="relative grid h-32 w-32 place-items-center rounded-[28px] border border-white/40 bg-white/90 shadow-card backdrop-blur-xl sm:h-36 sm:w-36">
                 <img
-                  src="/bytherixlogo.jpg"
+                  src="/logoicon.png"
                   alt="Bytherix"
                   className="h-16 w-16 rounded-2xl object-cover sm:h-20 sm:w-20"
                   onError={(e) => (e.currentTarget.style.display = "none")}
