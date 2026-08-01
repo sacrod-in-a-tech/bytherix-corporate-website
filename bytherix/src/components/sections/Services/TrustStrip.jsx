@@ -1,29 +1,86 @@
-import { motion } from 'framer-motion';
-import { TRUST_POINTS } from '../../../data/trustPoints';
-
+import { motion } from "framer-motion";
+import { TRUST_POINTS } from "../../../data/trustPoints";
 
 export default function TrustStrip() {
   return (
-    <div className="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-8 border-t border-white/8 pt-10">
-      {TRUST_POINTS.map((point, i) => {
-        const Icon = point.icon;
-        return (
-          <motion.div
-            key={point.id}
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.6 }}
-            transition={{ duration: 0.4, delay: i * 0.08 }}
-            className="flex items-start gap-3"
-          >
-            <Icon className="h-5 w-5 shrink-0 text-brand-teal-400 mt-0.5" strokeWidth={1.75} />
-            <div>
-              <h4 className="text-sm font-semibold text-white">{point.title}</h4>
-              <p className="mt-0.5 text-xs text-white/45 leading-relaxed">{point.description}</p>
-            </div>
-          </motion.div>
-        );
-      })}
+    <div className="mt-24">
+      {/* Top Divider */}
+      <div className="mb-10 h-px w-full bg-gradient-to-r from-transparent via-white/15 to-transparent" />
+
+      <div
+        className="
+          grid
+          grid-cols-1
+          gap-6
+          sm:grid-cols-2
+          xl:grid-cols-4
+        "
+      >
+        {TRUST_POINTS.map((point, index) => {
+          const Icon = point.icon;
+
+          return (
+            <motion.div
+              key={point.id}
+              initial={{ opacity: 0, y: 25 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{
+                duration: 0.45,
+                delay: index * 0.08,
+              }}
+              whileHover={{ y: -5 }}
+              className="
+                group
+                rounded-2xl
+                border
+                border-white/8
+                bg-white/[0.02]
+                p-6
+                transition-all
+                duration-300
+                hover:border-cyan-400/25
+                hover:bg-white/[0.04]
+                hover:shadow-[0_15px_35px_rgba(0,255,255,.08)]
+              "
+            >
+              <div className="flex items-start gap-4">
+                <div
+                  className="
+                    flex
+                    h-12
+                    w-12
+                    shrink-0
+                    items-center
+                    justify-center
+                    rounded-xl
+                    bg-cyan-500/10
+                    text-cyan-300
+                    ring-1
+                    ring-cyan-400/20
+                    transition-all
+                    duration-300
+                    group-hover:scale-110
+                    group-hover:bg-cyan-500/20
+                  "
+                >
+                  <Icon className="h-5 w-5" strokeWidth={1.8} />
+                </div>
+
+                <div>
+                  <h4 className="text-base font-semibold text-white">
+                    {point.title}
+                  </h4>
+
+                  <p className="mt-2 text-sm leading-6 text-white/55">
+                    {point.description}
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+          );
+        })}
+      </div>
     </div>
   );
 }
