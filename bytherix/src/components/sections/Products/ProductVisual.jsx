@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
-import founderPhoto from '../../../assets/founder.png';
-import oneForAllPhoto from '../../../assets/oneforall.png';
+import founderPhoto from '../../../assets/our founder.jpeg';
+import oneForAllPhoto from '../../../assets/one for all.jpeg';
 
 
 export default function ProductVisual({ variant }) {
