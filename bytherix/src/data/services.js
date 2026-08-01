@@ -1,10 +1,6 @@
 import { Code2, Smartphone, Gamepad2, ShieldCheck, Brain, LineChart } from 'lucide-react';
 
-/**
- * Services shown in "What We Provide". Each `accent` pairs a text color
- * with a matching translucent icon-badge background, rotating through
- * the brand's secondary palette the way the reference does per-card.
- */
+
 export const SERVICES = [
   {
     id: 'web-development',

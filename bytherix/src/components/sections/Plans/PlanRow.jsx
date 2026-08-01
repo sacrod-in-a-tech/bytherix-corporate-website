@@ -1,9 +1,5 @@
 import { motion } from 'framer-motion';
 
-/**
- * PlanRow
- * One tier in the vertical plans list (icon badge + name + copy).
- */
 export default function PlanRow({ plan, index, isLast }) {
   const Icon = plan.icon;
 

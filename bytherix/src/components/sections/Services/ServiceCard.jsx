@@ -1,10 +1,7 @@
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 
-/**
- * ServiceCard
- * One tile in the "What We Provide" grid.
- */
+
 export default function ServiceCard({ service, index }) {
   const Icon = service.icon;
 

@@ -5,11 +5,7 @@ import PlanRow from './PlanRow';
 import PlanVisual from './PlanVisual';
 import { PLANS } from '../../../data/plans';
 
-/**
- * Plans ("Our Plans")
- * Light section: eyebrow + big "PLANS" heading + illustration on the
- * left, three-tier list on the right, Compare Plans CTA centered below.
- */
+
 export default function Plans() {
   return (
     <section id="plans" className="bg-paper-50 py-20 sm:py-28">

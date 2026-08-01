@@ -1,10 +1,7 @@
 import { motion } from 'framer-motion';
 import { TRUST_POINTS } from '../../../data/trustPoints';
 
-/**
- * TrustStrip
- * Thin row of four reassurance points under the services grid.
- */
+
 export default function TrustStrip() {
   return (
     <div className="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-8 border-t border-white/8 pt-10">

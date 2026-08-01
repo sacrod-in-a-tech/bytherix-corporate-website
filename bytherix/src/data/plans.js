@@ -1,8 +1,5 @@
 import { Rocket, Crown, Users } from 'lucide-react';
 
-/**
- * Pricing tiers shown in the "Our Plans" section.
- */
 export const PLANS = [
   {
     id: 'basic',

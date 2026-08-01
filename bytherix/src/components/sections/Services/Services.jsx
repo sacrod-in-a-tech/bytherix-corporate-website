@@ -4,11 +4,6 @@ import ServiceCard from './ServiceCard';
 import TrustStrip from './TrustStrip';
 import { SERVICES } from '../../../data/services';
 
-/**
- * Services ("What We Provide")
- * Dark section, six-tile capability grid + trust strip.
- * id="services" is the NavLinks "We Offer" scroll target.
- */
 export default function Services() {
   return (
     <section id="services" className="bg-surface-950 py-20 sm:py-28">
