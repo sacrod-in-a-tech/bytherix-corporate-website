@@ -2,11 +2,6 @@ import { motion } from 'framer-motion';
 import { NAV_LINKS } from '../../../constants/navigation';
 import { scrollToSection } from '../../../utils/scrollToSection';
 
-/**
- * NavLinks
- * Desktop-only horizontal nav. Underline sweeps in on hover for a
- * premium micro-interaction instead of an abrupt color swap.
- */
 export default function NavLinks({ className = '' }) {
   return (
     <ul className={`hidden lg:flex items-center gap-8 ${className}`}>

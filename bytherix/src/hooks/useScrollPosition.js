@@ -1,9 +1,5 @@
 import { useEffect, useState } from 'react';
 
-/**
- * Tracks whether the page has scrolled past `threshold`.
- * Used by the Navbar to switch to a compact/blurred state.
- */
 export function useScrollPosition(threshold = 24) {
   const [scrolled, setScrolled] = useState(false);
 

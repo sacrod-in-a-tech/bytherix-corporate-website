@@ -26,7 +26,7 @@ export const COURSES = [
     image: web,
     title: 'Web Development',
     description: 'Build modern, responsive websites and web applications from scratch.',
-    price: '$123',
+    price: 'Rs. 5,000',
 
   },
   {
@@ -34,27 +34,23 @@ export const COURSES = [
     image: app,
     title: 'App Development',
     description: 'Create powerful mobile apps for Android and iOS using Flutter.',
-    price: '$123',
-    // from: 'from-emerald-600/40',
-    // to: 'to-brand-navy-950',
-    // iconColor: 'text-emerald-400',
+    price: 'Rs. 12,000',
+    
   },
   {
     id: 'game-development',
     image:game,
     title: 'Game Development',
     description: 'Design and develop engaging 2D & 3D games for multiple platforms.',
-    price: '$123',
-    // from: 'from-fuchsia-600/40',
-    // to: 'to-brand-navy-950',
-    // iconColor: 'text-fuchsia-400',
+    price: 'Rs. 20,000',
+    
   },
   {
     id: 'cyber-security',
     image: cyber,
     title: 'Cyber Security',
     description: 'Learn ethical hacking, penetration testing and secure your future.',
-    price: '$123',
+    price: 'Rs. 12,000',
 
   },
   {
@@ -62,14 +58,14 @@ export const COURSES = [
     image: ai,
     title: 'AI / ML Fundamentals',
     description: 'Understand AI & ML concepts and build intelligent real-world applications.',
-    price: '$123',
+    price: 'Rs. 15,000',
   },
   {
     id: 'ml-model-development',
     image: ml,
     title: 'ML Model Development',
     description: 'Build, train and deploy machine learning models that solve problems.',
-    price: '$123',
+    price: 'Rs. 10,000',
     from: 'from-teal-600/40',
     to: 'to-brand-navy-950',
     iconColor: 'text-teal-300',
@@ -79,14 +75,14 @@ export const COURSES = [
     image: py,
     title: 'Python Programming',
     description: 'Master Python programming from basics to advanced concepts.',
-    price: '$123',
+    price: 'Rs. 8,000',
   },
   {
     id: 'networking-essentials',
     image: network,
     title: 'Networking Essentials',
     description: 'Learn computer networks, TCP/IP, routing, switching and more.',
-    price: '$123',
+    price: 'Rs. 7,000',
     
   },
 ];
